@@ -1,0 +1,5 @@
+org/openjfx/_24279587_server/ClientHandler.class
+org/openjfx/_24279587_server/ScheduleManager.class
+org/openjfx/_24279587_server/LectureServer.class
+org/openjfx/_24279587_server/Lecture.class
+org/openjfx/_24279587_server/IncorrectActionException.class
